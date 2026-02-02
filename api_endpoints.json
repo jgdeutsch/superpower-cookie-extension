@@ -1,0 +1,90 @@
+{
+  "base_url": "https://api.superpower.com",
+  "authentication": {
+    "method": "cookie",
+    "cookie_name": "superpower-session",
+    "required_headers": {
+      "Origin": "https://app.superpower.com",
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
+    }
+  },
+  "endpoints": {
+    "user": {
+      "get_profile": {
+        "method": "GET",
+        "path": "/auth/me",
+        "description": "Get current user profile including name, email, address, DOB, etc."
+      }
+    },
+    "files": {
+      "list_files": {
+        "method": "GET",
+        "path": "/files",
+        "description": "List all user files (lab orders, lab results PDFs, intake forms)",
+        "response_contains": ["presignedUrl", "name", "uploadedAt", "orderIds"]
+      }
+    },
+    "chat": {
+      "list_history": {
+        "method": "GET",
+        "path": "/chat/history",
+        "description": "List all chat conversations with the AI assistant"
+      },
+      "get_chat_info": {
+        "method": "GET",
+        "path": "/chat/{chat_id}",
+        "description": "Get metadata about a specific chat conversation"
+      },
+      "get_messages": {
+        "method": "GET",
+        "path": "/chat/{chat_id}/messages",
+        "description": "Get all messages from a specific chat conversation - THIS IS WHERE BIOMARKER DATA APPEARS",
+        "notes": "The AI assistant includes specific biomarker values in its responses"
+      },
+      "send_message": {
+        "method": "POST",
+        "path": "/chat/followup",
+        "description": "Send a message to an existing chat"
+      }
+    },
+    "not_working": {
+      "notes": "These endpoints were found in the JS bundle but returned 404 or require different parameters",
+      "endpoints": [
+        "/protocol/reveal",
+        "/protocol/reveal/latest",
+        "/protocol/reveal/score",
+        "/questionnaire/intake",
+        "/data/records",
+        "/biomarker",
+        "/results",
+        "/observation",
+        "/marketplace",
+        "/concierge",
+        "/tasks"
+      ]
+    }
+  },
+  "medplum_server": {
+    "base_url": "https://medplum-server.superpower.com",
+    "notes": "FHIR-based backend for medical records. File URLs have presigned S3 access. Patient ID is in file references.",
+    "patient_reference_format": "Patient/{patient_id}"
+  },
+  "discovered_biomarkers_from_chat": {
+    "notes": "These values were extracted from AI chat responses - the AI has access to lab results",
+    "values": {
+      "Total Testosterone": "842 ng/dL",
+      "Free Testosterone": "13.3 pg/mL",
+      "Vitamin D": "29.5 ng/mL",
+      "TSH": "2.54 uIU/mL",
+      "Fasting Insulin": "9.2 µIU/mL",
+      "Lipoprotein(a)": "177.4 nmol/L",
+      "Ferritin": "47 ng/mL",
+      "Fasting Glucose": "96 mg/dL"
+    }
+  },
+  "user_info": {
+    "user_id": "15b69e48-69d2-4789-a95c-523f0c73de4c",
+    "patient_id": "050ad1d3-5e6e-4005-b417-efac924c664f",
+    "email": "jeff@superpower.com"
+  }
+}

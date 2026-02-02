@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      width: 400px;
+      padding: 16px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 14px;
+    }
+    h1 {
+      font-size: 18px;
+      margin: 0 0 16px 0;
+      color: #333;
+    }
+    .status {
+      padding: 12px;
+      border-radius: 8px;
+      margin-bottom: 16px;
+    }
+    .status.success {
+      background: #d4edda;
+      color: #155724;
+    }
+    .status.error {
+      background: #f8d7da;
+      color: #721c24;
+    }
+    .status.info {
+      background: #e7f3ff;
+      color: #004085;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-bottom: 8px;
+    }
+    button.primary {
+      background: #4F46E5;
+      color: white;
+    }
+    button.primary:hover {
+      background: #4338CA;
+    }
+    button.secondary {
+      background: #E5E7EB;
+      color: #374151;
+    }
+    button.secondary:hover {
+      background: #D1D5DB;
+    }
+    .cookie-preview {
+      background: #f5f5f5;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 12px;
+      margin-top: 12px;
+      max-height: 200px;
+      overflow-y: auto;
+      font-family: monospace;
+      font-size: 12px;
+      word-break: break-all;
+    }
+    .cookie-count {
+      font-size: 12px;
+      color: #666;
+      margin-top: 8px;
+    }
+    .format-select {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 12px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+    label {
+      display: block;
+      margin-bottom: 4px;
+      font-weight: 500;
+      color: #374151;
+    }
+  </style>
+</head>
+<body>
+  <h1>🍪 Superpower Cookie Exporter</h1>
+
+  <div id="status" class="status info">
+    Click a button to export cookies from app.superpower.com
+  </div>
+
+  <label for="format">Export Format:</label>
+  <select id="format" class="format-select">
+    <option value="header">Cookie Header (for curl/fetch)</option>
+    <option value="json">JSON (detailed)</option>
+    <option value="env">Environment Variable</option>
+    <option value="python">Python dict</option>
+  </select>
+
+  <button id="copyBtn" class="primary">📋 Copy Cookies to Clipboard</button>
+  <button id="previewBtn" class="secondary">👁 Preview Cookies</button>
+
+  <div id="cookieCount" class="cookie-count"></div>
+  <div id="preview" class="cookie-preview" style="display: none;"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
