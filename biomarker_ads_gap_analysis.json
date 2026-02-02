@@ -1,0 +1,786 @@
+{
+  "date_range": {
+    "start": "2025-11-04",
+    "end": "2026-02-02"
+  },
+  "total_keywords": 715,
+  "biomarkers_with_ads": [
+    {
+      "name": "Alanine Aminotransferase (ALT) Testing",
+      "slug": "alanine-aminotransferase-alt-test",
+      "keywords": 87,
+      "spend": 153263.816907,
+      "clicks": 28411,
+      "conversions": 635.474218,
+      "keyword_examples": [
+        "function health mark hyman",
+        "function health",
+        "function health alternatives"
+      ]
+    },
+    {
+      "name": "CRP / Albumin Ratio (CAR) Testing",
+      "slug": "crp-albumin-ratio-car-test",
+      "keywords": 6,
+      "spend": 1726.964888,
+      "clicks": 334,
+      "conversions": 3.5,
+      "keyword_examples": [
+        "cardiovascular health test",
+        "healthcare test",
+        "health care test"
+      ]
+    },
+    {
+      "name": "Cortisol Test",
+      "slug": "cortisol-test",
+      "keywords": 9,
+      "spend": 1549.7311670000001,
+      "clicks": 315,
+      "conversions": 2.5,
+      "keyword_examples": [
+        "cortisol test",
+        "cortisol labs",
+        "cortisol imbalance"
+      ]
+    },
+    {
+      "name": "Methylmalonic Acid (MMA) Testing",
+      "slug": "methylmalonic-acid-mma-test",
+      "keywords": 10,
+      "spend": 1280.9346070000001,
+      "clicks": 294,
+      "conversions": 1.5,
+      "keyword_examples": [
+        "inflammation test",
+        "at home inflammation test",
+        "inflammation markers"
+      ]
+    },
+    {
+      "name": "LDL P Test",
+      "slug": "ldl-p-test",
+      "keywords": 1,
+      "spend": 582.347803,
+      "clicks": 73,
+      "conversions": 3.088315,
+      "keyword_examples": [
+        "ldl p test"
+      ]
+    },
+    {
+      "name": "Ferritin Test",
+      "slug": "ferritin-test",
+      "keywords": 4,
+      "spend": 558.274773,
+      "clicks": 114,
+      "conversions": 0.866772,
+      "keyword_examples": [
+        "at home ferritin test",
+        "ferritin level",
+        "ferritin test"
+      ]
+    },
+    {
+      "name": "Vitamin A Test",
+      "slug": "vitamin-a-test",
+      "keywords": 2,
+      "spend": 265.838971,
+      "clicks": 57,
+      "conversions": 1.0,
+      "keyword_examples": [
+        "vitamin and mineral deficiency test",
+        "vitamin and nutrition blood test"
+      ]
+    },
+    {
+      "name": "Lipoprotein (a) Testing",
+      "slug": "lipoprotein-a-test",
+      "keywords": 2,
+      "spend": 257.596341,
+      "clicks": 45,
+      "conversions": 0.0,
+      "keyword_examples": [
+        "lipoprotein a test",
+        "lipoprotein a blood test"
+      ]
+    },
+    {
+      "name": "Thyroid-Stimulating Hormone (TSH) Testing",
+      "slug": "thyroid-stimulating-hormone-tsh-test",
+      "keywords": 4,
+      "spend": 165.568761,
+      "clicks": 20,
+      "conversions": 0.0,
+      "keyword_examples": [
+        "blood test tsh",
+        "blood test for thyroid tsh",
+        "t4 and tsh blood test"
+      ]
+    },
+    {
+      "name": "Insulin Test",
+      "slug": "insulin-test",
+      "keywords": 3,
+      "spend": 164.82999999999998,
+      "clicks": 42,
+      "conversions": 0.0,
+      "keyword_examples": [
+        "insulin test",
+        "optimal fasting insulin level",
+        "ideal fasting insulin level"
+      ]
+    },
+    {
+      "name": "Apolipoprotein B (ApoB) Testing",
+      "slug": "apolipoprotein-b-apob-test",
+      "keywords": 1,
+      "spend": 112.668864,
+      "clicks": 12,
+      "conversions": 0.0,
+      "keyword_examples": [
+        "apob test"
+      ]
+    },
+    {
+      "name": "Alkaline Phosphatase (ALP) Testing",
+      "slug": "alkaline-phosphatase-alp-test",
+      "keywords": 5,
+      "spend": 62.767716,
+      "clicks": 12,
+      "conversions": 0.0,
+      "keyword_examples": [
+        "alp lab test",
+        "alp lab",
+        "alp testing"
+      ]
+    },
+    {
+      "name": "Aspartate Aminotransferase (AST) Testing",
+      "slug": "aspartate-aminotransferase-ast-test",
+      "keywords": 2,
+      "spend": 43.59,
+      "clicks": 10,
+      "conversions": 0.0,
+      "keyword_examples": [
+        "optimal fasting insulin level",
+        "ideal fasting insulin level"
+      ]
+    },
+    {
+      "name": "Creatinine Test",
+      "slug": "creatinine-test",
+      "keywords": 1,
+      "spend": 22.201668,
+      "clicks": 7,
+      "conversions": 0.0,
+      "keyword_examples": [
+        "abnormal urea and creatinine"
+      ]
+    },
+    {
+      "name": "Lp(a) Testing",
+      "slug": "lp-a-test",
+      "keywords": 1,
+      "spend": 0.0,
+      "clicks": 0,
+      "conversions": 0.0,
+      "keyword_examples": [
+        "alp and ggt elevated"
+      ]
+    },
+    {
+      "name": "Gamma-Glutamyl Transferase (GGT) Testing",
+      "slug": "gamma-glutamyl-transferase-ggt-test",
+      "keywords": 3,
+      "spend": 0.0,
+      "clicks": 0,
+      "conversions": 0.0,
+      "keyword_examples": [
+        "alk phos and ggt elevated",
+        "alp ggt elevated",
+        "alp and ggt elevated"
+      ]
+    }
+  ],
+  "biomarkers_without_ads": [
+    {
+      "name": "Ultra-Sensitive Estradiol Test",
+      "slug": "ultra-sensitive-estradiol"
+    },
+    {
+      "name": "Vitamin B12 (Cobalamin) Testing",
+      "slug": "vitamin-b12-cobalamin-test"
+    },
+    {
+      "name": "Vitamin B2 (Riboflavin) Testing",
+      "slug": "vitamin-b2-riboflavin-test"
+    },
+    {
+      "name": "Vitamin B6 (Plasma) Testing",
+      "slug": "vitamin-b6-plasma-test"
+    },
+    {
+      "name": "Folate, RBC Test",
+      "slug": "folate-rbc-test"
+    },
+    {
+      "name": "Fructosamine Test",
+      "slug": "fructosamine-test"
+    },
+    {
+      "name": "Cardio IQ Insulin Resistance Test",
+      "slug": "cardio-iq-insulin-resistance-test"
+    },
+    {
+      "name": "Adiponectin Test",
+      "slug": "adiponectin-test"
+    },
+    {
+      "name": "Leptin Test",
+      "slug": "leptin-test"
+    },
+    {
+      "name": "Magnesium Test",
+      "slug": "magnesium-test"
+    },
+    {
+      "name": "Selenium Test",
+      "slug": "selenium-test"
+    },
+    {
+      "name": "Vitamin K Test",
+      "slug": "vitamin-k-test"
+    },
+    {
+      "name": "Vitamin E Test",
+      "slug": "vitamin-e-test"
+    },
+    {
+      "name": "Vitamin C Test",
+      "slug": "vitamin-c-test"
+    },
+    {
+      "name": "SDMA Test",
+      "slug": "sdma-test"
+    },
+    {
+      "name": "ADMA Test",
+      "slug": "adma-test"
+    },
+    {
+      "name": "Cystatin C (with eGFR) Testing",
+      "slug": "cystatin-c-with-egfr-test"
+    },
+    {
+      "name": "Lipoprotein fractionation Test",
+      "slug": "lipoprotein-fractionation-test"
+    },
+    {
+      "name": "Cardio IQ Insulin Test",
+      "slug": "cardio-iq-insulin-test"
+    },
+    {
+      "name": "Mercury, blood Test",
+      "slug": "mercury-blood-test"
+    },
+    {
+      "name": "Glucose, plasma Test",
+      "slug": "glucose-plasma-test"
+    },
+    {
+      "name": "Thyroid antibodies Test",
+      "slug": "thyroid-antibodies-test"
+    },
+    {
+      "name": "AMH (anti-M\u00fcllerian hormone) Testing",
+      "slug": "amh-anti-m-llerian-hormone-test"
+    },
+    {
+      "name": "LH Test",
+      "slug": "lh-test"
+    },
+    {
+      "name": "FSH",
+      "slug": "fsh-test"
+    },
+    {
+      "name": "17-hydroxyprogesterone Test",
+      "slug": "17-hydroxyprogesterone-test"
+    },
+    {
+      "name": "Estradiol",
+      "slug": "estradiol-ultrasensitive-test"
+    },
+    {
+      "name": "Celiac Disease Comprehensive Panel Testing",
+      "slug": "celiac-disease-comprehensive-panel-test"
+    },
+    {
+      "name": "Rheumatoid factor",
+      "slug": "rheumatoid-factor-test"
+    },
+    {
+      "name": "CCP antibody Test",
+      "slug": "ccp-antibody-test"
+    },
+    {
+      "name": "dsDNA antibody Test",
+      "slug": "dsdna-antibody-test"
+    },
+    {
+      "name": "Thyroid peroxidase antibody",
+      "slug": "thyroid-peroxidase-antibody-test"
+    },
+    {
+      "name": "Thyroglobulin antibody Test",
+      "slug": "thyroglobulin-antibody-test"
+    },
+    {
+      "name": "ANA (antinuclear antibody) Testing",
+      "slug": "ana-antinuclear-antibody-test"
+    },
+    {
+      "name": "RDW / MCV Ratio Testing",
+      "slug": "rdw-mcv-ratio-test"
+    },
+    {
+      "name": "Ferritin-to-Albumin Ratio (FAR) Testing",
+      "slug": "ferritin-to-albumin-ratio-far-test"
+    },
+    {
+      "name": "Monocyte-to-Lymphocyte Ratio (MLR) Testing",
+      "slug": "monocyte-to-lymphocyte-ratio-mlr-test"
+    },
+    {
+      "name": "Systemic Inflammation Response Index (SIRI) Testing",
+      "slug": "systemic-inflammation-response-index-siri-test"
+    },
+    {
+      "name": "Neutrophil-to-Lymphocyte & Platelet Ratio (NLPR) Testing",
+      "slug": "neutrophil-to-lymphocyte-and-platelet-ratio-nlpr-test"
+    },
+    {
+      "name": "Platelet-to-WBC Ratio Test",
+      "slug": "platelet-to-wbc-ratio-test"
+    },
+    {
+      "name": "Platelet-to-Lymphocyte Ratio Test",
+      "slug": "platelet-to-lymphocyte-ratio-test"
+    },
+    {
+      "name": "Lymphocyte-to-Monocyte Ratio (LMR) Testing",
+      "slug": "lymphocyte-to-monocyte-ratio-lmr-test"
+    },
+    {
+      "name": "Neutrophil-to-Lymphocyte Ratio Test",
+      "slug": "neutrophil-to-lymphocyte-ratio-test"
+    },
+    {
+      "name": "Monocyte-to-HDL Ratio (MHR) Testing",
+      "slug": "monocyte-to-hdl-ratio-mhr-test"
+    },
+    {
+      "name": "Systemic Immune-Inflammation Index (SII) Testing",
+      "slug": "systemic-immune-inflammation-index-sii-test"
+    },
+    {
+      "name": "Testosterone / Estradiol (T:E2) Testing",
+      "slug": "testosterone-estradiol-t-e2-test"
+    },
+    {
+      "name": "Free Androgen Index (FAI) Testing",
+      "slug": "free-androgen-index-fai-test"
+    },
+    {
+      "name": "GGT-to-HDL Cholesterol Ratio (GGT / HDL-C) Testing",
+      "slug": "ggt-to-hdl-cholesterol-ratio-ggt-hdl-c-test"
+    },
+    {
+      "name": "Bilirubin-to-Albumin Ratio (BAR) Testing",
+      "slug": "bilirubin-to-albumin-ratio-bar-test"
+    },
+    {
+      "name": "Indirect-to-Direct Bilirubin Ratio (I/D Bilirubin Ratio) Testing",
+      "slug": "indirect-to-direct-bilirubin-ratio-i-d-bilirubin-ratio-test"
+    },
+    {
+      "name": "Non-HDL Cholesterol / Apolipoprotein B (Non-HDL-C / ApoB) Testing",
+      "slug": "non-hdl-cholesterol-apolipoprotein-b-non-hdl-c-apob-test"
+    },
+    {
+      "name": "Corrected Calcium (Albumin-adjusted) Testing",
+      "slug": "corrected-calcium-albumin-adjusted-test"
+    },
+    {
+      "name": "Uric Acid / HDL-C Testing",
+      "slug": "uric-acid-hdl-c-test"
+    },
+    {
+      "name": "(Triglyceride - Glucose Index) - TyG Index Testing",
+      "slug": "triglyceride-glucose-index-tyg-index-test"
+    },
+    {
+      "name": "LDL-C / ApoB Testing",
+      "slug": "ldl-c-apob-test"
+    },
+    {
+      "name": "TG / ApoB Testing",
+      "slug": "tg-apob-test"
+    },
+    {
+      "name": "Neutrophil-to-HDL Cholesterol Ratio (NHR) Testing",
+      "slug": "neutrophil-to-hdl-cholesterol-ratio-nhr-test"
+    },
+    {
+      "name": "Atherogenic Coefficient Test",
+      "slug": "atherogenic-coefficient-test"
+    },
+    {
+      "name": "Atherogenic Index of Plasma (AIP) Testing",
+      "slug": "atherogenic-index-of-plasma-aip-test"
+    },
+    {
+      "name": "Triglyceride / HDL Cholesterol (Molar Ratio) Testing",
+      "slug": "triglyceride-hdl-cholesterol-molar-ratio-test"
+    },
+    {
+      "name": "Non-HDL Cholesterol / Total Cholesterol (Mass Ratio) Testing",
+      "slug": "non-hdl-cholesterol-total-cholesterol-mass-ratio-test"
+    },
+    {
+      "name": "VLDL Size Test",
+      "slug": "vldl-size-test"
+    },
+    {
+      "name": "LDL Cholesterol / Total Cholesterol (Mass Ratio) Testing",
+      "slug": "ldl-cholesterol-total-cholesterol-mass-ratio-test"
+    },
+    {
+      "name": "Triiodothyronine (T3), Free Testing",
+      "slug": "triiodothyronine-t3-free-test"
+    },
+    {
+      "name": "Large VLDL P Test",
+      "slug": "large-vldl-p-test"
+    },
+    {
+      "name": "Large HDL P Test",
+      "slug": "large-hdl-p-test"
+    },
+    {
+      "name": "HDL Size Test",
+      "slug": "hdl-size-test"
+    },
+    {
+      "name": "LDL Size Test",
+      "slug": "ldl-size-test"
+    },
+    {
+      "name": "Small LDL P Test",
+      "slug": "small-ldl-p-test"
+    },
+    {
+      "name": "HDL P Test",
+      "slug": "hdl-p-test"
+    },
+    {
+      "name": "Prostate Specific Antigen (PSA), Total Testing",
+      "slug": "prostate-specific-antigen-psa-total-test"
+    },
+    {
+      "name": "Prostate Specific Antigen (PSA), Free Testing",
+      "slug": "prostate-specific-antigen-psa-free-test"
+    },
+    {
+      "name": "Prolactin Test",
+      "slug": "prolactin-test"
+    },
+    {
+      "name": "Erythrocyte Sedimentation Rate (ESR) Testing",
+      "slug": "erythrocyte-sedimentation-rate-esr-test"
+    },
+    {
+      "name": "Progesterone Test",
+      "slug": "progesterone-test"
+    },
+    {
+      "name": "Insulin-Like Growth Factor 1 (IGF-1) Testing",
+      "slug": "insulin-like-growth-factor-1-igf-1-test"
+    },
+    {
+      "name": "Luteinizing Hormone (LH) Testing",
+      "slug": "luteinizing-hormone-lh-test"
+    },
+    {
+      "name": "Follicle Stimulating Hormone (FSH) Testing",
+      "slug": "follicle-stimulating-hormone-fsh-test"
+    },
+    {
+      "name": "Folate Test",
+      "slug": "folate-test"
+    },
+    {
+      "name": "Vitamin B12 Test",
+      "slug": "vitamin-b12-test"
+    },
+    {
+      "name": "Thyroglobulin Antibodies Test",
+      "slug": "thyroglobulin-antibodies-test"
+    },
+    {
+      "name": "Thyroid peroxidase antibody Test",
+      "slug": "thyroid-peroxidase-antibodies-tpo-test"
+    },
+    {
+      "name": "Homocysteine Test",
+      "slug": "homocysteine-test"
+    },
+    {
+      "name": "Bilirubin, Indirect Test",
+      "slug": "bilirubin-indirect-test"
+    },
+    {
+      "name": "Bilirubin, Direct Test",
+      "slug": "bilirubin-direct-test"
+    },
+    {
+      "name": "Uric Acid Test",
+      "slug": "uric-acid-test"
+    },
+    {
+      "name": "DHEA Sulfate (DHEA-S) Testing",
+      "slug": "dhea-sulfate-dhea-s-test"
+    },
+    {
+      "name": "Vitamin D, 25-Hydroxy Test",
+      "slug": "vitamin-d-25-hydroxy-test"
+    },
+    {
+      "name": "High-Sensitivity C-Reactive Protein (hs-CRP) Testing",
+      "slug": "high-sensitivity-c-reactive-protein-hs-crp-test"
+    },
+    {
+      "name": "Estimated Average Glucose (mmol/L) Testing",
+      "slug": "estimated-average-glucose-mmol-l-test"
+    },
+    {
+      "name": "Estimated Average Glucose (mg/dL) Testing",
+      "slug": "estimated-average-glucose-mg-dl-test"
+    },
+    {
+      "name": "Hemoglobin A1c (HbA1c) Testing",
+      "slug": "hemoglobin-a1c-hba1c-test"
+    },
+    {
+      "name": "Iron Saturation Test",
+      "slug": "iron-saturation-test"
+    },
+    {
+      "name": "Total Iron Binding Capacity (TIBC) Testing",
+      "slug": "total-iron-binding-capacity-tibc-test"
+    },
+    {
+      "name": "Iron, Total Test",
+      "slug": "iron-total-test"
+    },
+    {
+      "name": "Sex Hormone Binding Globulin (SHBG) Testing",
+      "slug": "sex-hormone-binding-globulin-shbg-test"
+    },
+    {
+      "name": "Testosterone, Free Test",
+      "slug": "testosterone-free-test"
+    },
+    {
+      "name": "Testosterone, Bioavailable Test",
+      "slug": "testosterone-bioavailable-test"
+    },
+    {
+      "name": "Testosterone, Total Test",
+      "slug": "testosterone-total-test"
+    },
+    {
+      "name": "LDL/HDL Ratio Testing",
+      "slug": "ldl-hdl-ratio-test"
+    },
+    {
+      "name": "Non-HDL Cholesterol Test",
+      "slug": "non-hdl-cholesterol-test"
+    },
+    {
+      "name": "Cholesterol/HDL Ratio Testing",
+      "slug": "cholesterol-hdl-ratio-test"
+    },
+    {
+      "name": "LDL Cholesterol Test",
+      "slug": "ldl-cholesterol-test"
+    },
+    {
+      "name": "Triglycerides Test",
+      "slug": "triglycerides-test"
+    },
+    {
+      "name": "HDL Cholesterol Test",
+      "slug": "hdl-cholesterol-test"
+    },
+    {
+      "name": "Free T4 Index (T7) Testing",
+      "slug": "free-t4-index-t7-test"
+    },
+    {
+      "name": "Cholesterol, Total Test",
+      "slug": "cholesterol-total-test"
+    },
+    {
+      "name": "Thyroxine (T4), Total Testing",
+      "slug": "thyroxine-t4-total-test"
+    },
+    {
+      "name": "Blood Urea Nitrogen (BUN) Testing",
+      "slug": "blood-urea-nitrogen-bun-test"
+    },
+    {
+      "name": "T3 Uptake Test",
+      "slug": "t3-uptake-test"
+    },
+    {
+      "name": "Protein, Total Test",
+      "slug": "protein-total-test"
+    },
+    {
+      "name": "Bilirubin, Total Test",
+      "slug": "bilirubin-total-test"
+    },
+    {
+      "name": "Sodium Test",
+      "slug": "sodium-test"
+    },
+    {
+      "name": "Potassium Test",
+      "slug": "potassium-test"
+    },
+    {
+      "name": "Glucose Test",
+      "slug": "glucose-test"
+    },
+    {
+      "name": "Globulin Test",
+      "slug": "globulin-test"
+    },
+    {
+      "name": "Estimated Glomerular Filtration Rate (eGFR) Testing",
+      "slug": "estimated-glomerular-filtration-rate-egfr-test"
+    },
+    {
+      "name": "Chloride Test",
+      "slug": "chloride-test"
+    },
+    {
+      "name": "Carbon Dioxide (CO2) Testing",
+      "slug": "carbon-dioxide-co2-test"
+    },
+    {
+      "name": "Calcium Test",
+      "slug": "calcium-test"
+    },
+    {
+      "name": "BUN/Creatinine Ratio Testing",
+      "slug": "bun-creatinine-ratio-test"
+    },
+    {
+      "name": "Albumin Test",
+      "slug": "albumin-test"
+    },
+    {
+      "name": "Albumin/Globulin Ratio Testing",
+      "slug": "albumin-globulin-ratio-test"
+    },
+    {
+      "name": "Mean Platelet Volume (MPV) Testing",
+      "slug": "mean-platelet-volume-mpv-test"
+    },
+    {
+      "name": "Basophils, Absolute Test",
+      "slug": "basophils-absolute-test"
+    },
+    {
+      "name": "Eosinophils Test",
+      "slug": "eosinophils-test"
+    },
+    {
+      "name": "Basophils Test",
+      "slug": "basophils-test"
+    },
+    {
+      "name": "Eosinophils, Absolute Test",
+      "slug": "eosinophils-absolute-test"
+    },
+    {
+      "name": "Monocytes, Absolute Test",
+      "slug": "monocytes-absolute-test"
+    },
+    {
+      "name": "Monocytes Test",
+      "slug": "monocytes-test"
+    },
+    {
+      "name": "Lymphocytes, Absolute Test",
+      "slug": "lymphocytes-absolute-test"
+    },
+    {
+      "name": "Lymphocytes Test",
+      "slug": "lymphocytes-test"
+    },
+    {
+      "name": "Neutrophils, Absolute Test",
+      "slug": "neutrophils-absolute-test"
+    },
+    {
+      "name": "Neutrophils Test",
+      "slug": "neutrophils-test"
+    },
+    {
+      "name": "Platelet Count Test",
+      "slug": "platelet-count-test"
+    },
+    {
+      "name": "Red Cell Distribution Width (RDW) Testing",
+      "slug": "red-cell-distribution-width-rdw-test"
+    },
+    {
+      "name": "Mean Corpuscular Hemoglobin Concentration (MCHC) Testing",
+      "slug": "mean-corpuscular-hemoglobin-concentration-mchc-test"
+    },
+    {
+      "name": "Mean Corpuscular Hemoglobin (MCH) Testing",
+      "slug": "mean-corpuscular-hemoglobin-mch-test"
+    },
+    {
+      "name": "Hematocrit Test",
+      "slug": "hematocrit-test"
+    },
+    {
+      "name": "Mean Corpuscular Volume (MCV) Testing",
+      "slug": "mean-corpuscular-volume-mcv-test"
+    },
+    {
+      "name": "Hemoglobin",
+      "slug": "hemoglobin-01dd4"
+    },
+    {
+      "name": "White Blood Cells (WBC) Testing",
+      "slug": "white-blood-cells-wbc-test"
+    },
+    {
+      "name": "Red Blood Cells (RBC) Testing",
+      "slug": "red-blood-cells-rbc-test"
+    }
+  ],
+  "summary": {
+    "with_ads": 16,
+    "without_ads": 143,
+    "total_biomarkers": 159,
+    "coverage_pct": 10.062893081761008
+  }
+}
