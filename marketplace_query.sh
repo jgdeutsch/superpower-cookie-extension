@@ -8,13 +8,22 @@
 #
 # Commands:
 #   supplements [category]     - List supplements, optionally filter by category
-#   tests [category]           - List tests, optionally filter by category
+#   tests [category]           - List marketplace test panels/kits
 #   prescriptions              - List all prescriptions with pricing
 #   categories                 - List all product categories
 #   search <term>              - Search products by name/description
 #   by-category <category>     - Get all products in a category
 #   stats                      - Show database statistics
 #   sql <query>                - Run custom SQL query
+#
+# NEW - Comprehensive Test Database:
+#   biomarkers [category]      - List blood biomarkers by category
+#   gut [category]             - List gut microbiome biomarkers
+#   diseases [category]        - List disease blood tests
+#   cancer [type]              - List cancer biomarker tests by cancer type
+#   toxins [type]              - List toxin tests (heavy_metal or environmental)
+#   guides [category]          - List biomarker educational guides
+#   all-tests                  - Show counts of all test types
 #
 
 DB="/Users/jeffy/superpower-cookie-extension/superpower_marketplace.db"
@@ -123,28 +132,99 @@ case "${1:-help}" in
         fi
         query "$2"
         ;;
+    biomarkers)
+        if [ -n "$2" ]; then
+            query "SELECT name, category, url FROM biomarkers WHERE test_type='blood' AND category LIKE '%$2%' ORDER BY category, name"
+        else
+            query "SELECT category, COUNT(*) as count FROM biomarkers WHERE test_type='blood' GROUP BY category ORDER BY count DESC"
+        fi
+        ;;
+    gut)
+        if [ -n "$2" ]; then
+            query "SELECT name, category, url FROM biomarkers WHERE test_type='gut' AND category LIKE '%$2%' ORDER BY category, name"
+        else
+            query "SELECT category, COUNT(*) as count FROM biomarkers WHERE test_type='gut' GROUP BY category ORDER BY count DESC"
+        fi
+        ;;
+    diseases)
+        if [ -n "$2" ]; then
+            query "SELECT disease_name, category, url FROM disease_tests WHERE category LIKE '%$2%' ORDER BY category, disease_name"
+        else
+            query "SELECT category, COUNT(*) as count FROM disease_tests GROUP BY category ORDER BY count DESC"
+        fi
+        ;;
+    cancer)
+        if [ -n "$2" ]; then
+            query "SELECT test_name, cancer_type, url FROM cancer_tests WHERE cancer_type LIKE '%$2%' ORDER BY cancer_type, test_name"
+        else
+            query "SELECT cancer_type, COUNT(*) as count FROM cancer_tests GROUP BY cancer_type ORDER BY count DESC"
+        fi
+        ;;
+    toxins)
+        if [ -n "$2" ]; then
+            query "SELECT name, toxin_type, category, url FROM toxin_tests WHERE toxin_type LIKE '%$2%' ORDER BY category, name"
+        else
+            query "SELECT toxin_type, category, COUNT(*) as count FROM toxin_tests GROUP BY toxin_type, category ORDER BY toxin_type, count DESC"
+        fi
+        ;;
+    guides)
+        if [ -n "$2" ]; then
+            query "SELECT name, category, url FROM biomarkers WHERE test_type='guide' AND category LIKE '%$2%' ORDER BY category, name"
+        else
+            query "SELECT category, COUNT(*) as count FROM biomarkers WHERE test_type='guide' GROUP BY category ORDER BY count DESC"
+        fi
+        ;;
+    all-tests)
+        echo "=== Superpower Test Database Summary ==="
+        echo ""
+        query "SELECT 'Marketplace Panels' as type, COUNT(*) as count FROM tests WHERE active=1"
+        query "SELECT 'Blood Biomarkers' as type, COUNT(*) as count FROM biomarkers WHERE test_type='blood'"
+        query "SELECT 'Gut Biomarkers' as type, COUNT(*) as count FROM biomarkers WHERE test_type='gut'"
+        query "SELECT 'Biomarker Guides' as type, COUNT(*) as count FROM biomarkers WHERE test_type='guide'"
+        query "SELECT 'Disease Tests' as type, COUNT(*) as count FROM disease_tests"
+        query "SELECT 'Cancer Tests' as type, COUNT(*) as count FROM cancer_tests"
+        query "SELECT 'Heavy Metal Tests' as type, COUNT(*) as count FROM toxin_tests WHERE toxin_type='heavy_metal'"
+        query "SELECT 'Environmental Toxin Tests' as type, COUNT(*) as count FROM toxin_tests WHERE toxin_type='environmental'"
+        echo ""
+        query "SELECT 'TOTAL' as type,
+               (SELECT COUNT(*) FROM tests WHERE active=1) +
+               (SELECT COUNT(*) FROM biomarkers) +
+               (SELECT COUNT(*) FROM disease_tests) +
+               (SELECT COUNT(*) FROM cancer_tests) +
+               (SELECT COUNT(*) FROM toxin_tests) as count"
+        ;;
     help|*)
         cat << 'HELP'
 Superpower Marketplace Query Tool
 
-Commands:
+MARKETPLACE Commands:
   supplements [category]     - List supplements, optionally filter by category
-  tests [category]           - List tests, optionally filter by category
+  tests [category]           - List marketplace test panels/kits
   prescriptions              - List all prescriptions with pricing
   categories                 - List all product categories
   search <term>              - Search products by name/description
   by-category <category>     - Get all products in a category
-  stats                      - Show database statistics
+  stats                      - Show marketplace statistics
+
+TEST DATABASE Commands:
+  biomarkers [category]      - List blood biomarkers (125 tests)
+  gut [category]             - List gut microbiome biomarkers (34 tests)
+  diseases [category]        - List disease blood tests (93 tests)
+  cancer [type]              - List cancer biomarker tests (76 tests)
+  toxins [type]              - List toxin tests (56 tests)
+  guides [category]          - List biomarker guides (56 guides)
+  all-tests                  - Show summary of all test types
+
   sql <query>                - Run custom SQL query
 
 Examples:
-  ./marketplace_query.sh supplements
-  ./marketplace_query.sh supplements "Heart Health"
-  ./marketplace_query.sh tests "Metabolic"
-  ./marketplace_query.sh search vitamin
-  ./marketplace_query.sh by-category "Brain & Cognitive Health"
-  ./marketplace_query.sh stats
-  ./marketplace_query.sh sql "SELECT name, price_cents FROM supplements ORDER BY price_cents DESC LIMIT 10"
+  ./marketplace_query.sh all-tests
+  ./marketplace_query.sh biomarkers "Heart"
+  ./marketplace_query.sh gut "Beneficial"
+  ./marketplace_query.sh diseases "Metabolic"
+  ./marketplace_query.sh cancer "Prostate"
+  ./marketplace_query.sh toxins "heavy_metal"
+  ./marketplace_query.sh sql "SELECT * FROM biomarkers WHERE name LIKE '%Cortisol%'"
 HELP
         ;;
 esac
